@@ -1,0 +1,4 @@
+apps/api/.env
+apps/api/data/
+apps/web/.next/
+apps/web/node_modules/
